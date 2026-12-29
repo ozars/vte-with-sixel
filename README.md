@@ -1,8 +1,13 @@
 vte
 ===
 
-[![Build Status](https://travis-ci.org/alacritty/vte.svg?branch=master)](https://travis-ci.org/alacritty/vte)
-[![Crates.io Version](https://img.shields.io/crates/v/vte.svg)](https://crates.io/crates/vte/)
+[![Crates.io Version](https://img.shields.io/crates/v/vte-with-sixel.svg)](https://crates.io/crates/vte-with-sixel/)
+
+**NOTE:** These changes are [rejected][1] by upstream, so this is a personal
+fork for maintaining a sixel interface. Assume no guarantees as this might
+become an abandonware.
+
+[1]: https://github.com/alacritty/vte/pull/183
 
 Parser for implementing virtual terminal emulators in Rust.
 

@@ -1,22 +1,23 @@
 [package]
-authors = ["Joe Wilm <joe@jwilm.com>", "Christian Duerr <contact@christianduerr.com>"]
-description = "Parser for implementing terminal emulators"
-repository = "https://github.com/alacritty/vte"
-documentation = "https://docs.rs/vte/"
-keywords = ["ansi", "vte", "parser", "terminal"]
-categories = ["parsing", "no-std"]
-exclude = ["/.travis.yml"]
+# Commented out original authors since this is a fork. I'm not adding myself
+# since this a fork for personal use with little to no guarantees.
+# authors = ["Joe Wilm <joe@jwilm.com>", "Christian Duerr <contact@christianduerr.com>"]
+description = "This is a fork of vte to have a sixel interface, tracked separately since rejected by upstream"
+repository = "https://github.com/ozars/vte-with-sixel"
+documentation = "https://docs.rs/vte-with-sixel/"
+keywords = ["ansi", "vte", "parser", "terminal", "sixel"]
+categories = ["parsing"]
 readme = "README.md"
 license = "Apache-2.0 OR MIT"
-version = "0.15.0"
-name = "vte"
+version = "0.15.0-vte-with-sixel-0.15.1"
+name = "vte-with-sixel"
 edition = "2024"
-rust-version = "1.88.0"
+rust-version = "1.100.0"
 include = ["README.md", "LICENSE-APACHE", "LICENSE-MIT", "Cargo.toml", "src/**/*.rs"]
 
 [features]
 ansi = ["log", "cursor-icon", "bitflags"]
-default = ["std"]
+default = ["std", "ansi", "serde"]
 std = ["memchr/std"]
 serde = ["dep:serde"]
 
