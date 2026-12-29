@@ -11,7 +11,7 @@ become an abandonware.
 an unfortunate name coincidence I realized after I published this crate.
 
 [1]: https://github.com/alacritty/vte/pull/183
-[2]: https://packages.guix.gnu.org/packages/vte-with-sixel/0.73.92/
+[2]: https://packages.guix.gnu.org/packages/vte-with-sixel/
 
 Parser for implementing virtual terminal emulators in Rust.
 
