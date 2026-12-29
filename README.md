@@ -7,7 +7,11 @@ vte
 fork for maintaining a sixel interface. Assume no guarantees as this might
 become an abandonware.
 
+**NOTE:** This library has no relation to GNU's [vte-with-sixel][2]. It's just
+an unfortunate name coincidence I realized after I published this crate.
+
 [1]: https://github.com/alacritty/vte/pull/183
+[2]: https://packages.guix.gnu.org/packages/vte-with-sixel/0.73.92/
 
 Parser for implementing virtual terminal emulators in Rust.
 
