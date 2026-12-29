@@ -854,7 +854,7 @@ pub trait Perform {
     ///
     /// The previously selected handler should be notified that the DCS has
     /// terminated.
-    #[deprecated(since = "0.15.1", note = "use unhook_with instead")]
+    #[deprecated(since = "0.15.0-0.0.1", note = "use unhook_with instead")]
     // XXX: Double check above version number in PR.
     fn unhook(&mut self) {}
 
